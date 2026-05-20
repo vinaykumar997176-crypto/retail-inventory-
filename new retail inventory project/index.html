@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retail Inventory and Sales Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loginScreen" class="auth-shell">
+    <header class="auth-header">
+      <div class="auth-brand">
+        <div class="auth-logo" aria-hidden="true">
+          <span></span>
+        </div>
+        <div>
+          <strong>RETAILFLOW</strong>
+          <small>inventory software</small>
+        </div>
+      </div>
+      <nav class="auth-nav">
+        <a id="featuresMenuLink" href="#" class="features-menu-link">Features <span>⌄</span></a>
+        <a href="#">Solutions <span>⌄</span></a>
+        <a href="#">Resources <span>⌄</span></a>
+        <a href="#">Pricing</a>
+        <a href="#">About Us <span>⌄</span></a>
+        <a href="#">Contact Sales</a>
+        <a href="#loginForm">Login</a>
+      </nav>
+      <a class="auth-trial" href="#loginForm">Start free trial <span>→</span></a>
+    </header>
+    <section id="featuresPanel" class="features-panel hidden" aria-label="Features menu">
+      <aside class="features-sidebar">
+        <p>Core Operations</p>
+        <a href="#">Inventory Management</a>
+        <a href="#">Order Management</a>
+        <a href="#">Production</a>
+        <a href="#">Purchasing</a>
+        <a href="#">Reporting &amp; Analytics</a>
+        <a class="selected" href="#">Sales &amp; Marketing Tools <span>›</span></a>
+        <a href="#">View all features</a>
+      </aside>
+      <div class="features-content">
+        <button id="closeFeaturesPanel" class="features-close" type="button" aria-label="Close features panel">
+          <span>×</span> Close
+        </button>
+        <div class="features-intro">
+          <h2>Sales &amp; Marketing Tools</h2>
+          <p>Stop switching between systems. Manage your pipeline, customer relationships and marketing where your inventory already live. <a href="#">View all features.</a></p>
+        </div>
+        <div class="features-divider"></div>
+        <div class="features-details">
+          <div>
+            <p class="features-kicker">Sales &amp; Marketing Tools</p>
+            <article>
+              <h3>Unleashed CRM</h3>
+              <p>Manage customers, sales and inventory from one system</p>
+            </article>
+            <article>
+              <h3>Unleashed Marketing Accelerator</h3>
+              <p>Turn customer data into smarter marketing decisions</p>
+            </article>
+            <article>
+              <h3>Unleashed Sales Growth</h3>
+              <p>Quote smarter and manage your sales pipeline</p>
+            </article>
+          </div>
+          <aside class="case-study-card">
+            <div class="case-study-image">
+              <span></span>
+            </div>
+            <div class="case-study-body">
+              <h3>Driving growth with Unleashed, Xero and Prospect CRM</h3>
+              <p>Learn how WhiteWash Laboratories experienced tremendous growth with Unleashed, Xero, and Prospect CRM.</p>
+              <a href="#">Read case study</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <nav class="auth-subnav" aria-label="Inventory software sections">
+      <a href="#">Why RetailFlow</a>
+      <div>
+        <a href="#">The ROI of RetailFlow</a>
+        <a href="#">Customer Success Stories</a>
+      </div>
+    </nav>
+    <main class="auth-main">
+      <section class="auth-copy">
+        <h1>Inventory Software Demos</h1>
+        <p>Watch our demo videos and discover how our inventory, purchasing, production, and sales features help you save time, collaborate better, and maximize productivity.</p>
+        <div class="hero-actions">
+          <a class="hero-button hero-button-outline" href="#loginForm">Start a free trial</a>
+          <a class="hero-button hero-button-solid" href="#loginForm">Schedule a live demo <span>→</span></a>
+        </div>
+        <div class="trust-row" aria-label="Review rating">
+          <strong>Excellent</strong>
+          <span class="stars">★★★★★</span>
+          <a href="#">1,211 reviews on</a>
+          <strong class="trustpilot">★ Trustpilot</strong>
+        </div>
+      </section>
+      <section class="auth-visual" aria-label="Inventory demo preview">
+        <div class="chat-bubble red"><span></span><span></span><span></span></div>
+        <div class="chat-bubble teal"><span></span><span></span><span></span></div>
+        <div class="paper-plane"></div>
+        <div class="photo-frame">
+          <div class="person-illustration">
+            <div class="hair"></div>
+            <div class="face"></div>
+            <div class="body"></div>
+            <div class="laptop"></div>
+          </div>
+        </div>
+      </section>
+      <aside class="login-card" aria-label="Retail inventory login">
+        <div class="login-card-top">
+          <p>Secure access</p>
+          <h2>Login</h2>
+        </div>
+        <form id="loginForm" class="login-form">
+          <label for="loginUsername">Email</label>
+          <input id="loginUsername" type="email" placeholder="vinay@0001.com" autocomplete="username" required />
+
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" placeholder="Enter password" autocomplete="current-password" required />
+
+          <div id="loginError" class="login-error" role="alert"></div>
+          <button type="submit" class="hero-button hero-button-solid">Sign in <span>→</span></button>
+          <p class="login-hint">Use vinay@0001.com and your password to sign in.</p>
+        </form>
+      </aside>
+    </main>
+  </div>
+
+  <div class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">RIS</div>
+        <div>
+          <h1>Retail Inventory</h1>
+          <p>Inventory & Sales System</p>
+        </div>
+      </div>
+      <nav class="menu">
+        <button class="menu-item active" data-section="dashboard">Dashboard</button>
+        <button class="menu-item" data-section="products">Products</button>
+        <button class="menu-item" data-section="customers">Customers</button>
+        <button class="menu-item" data-section="sales">Sales</button>
+        <button class="menu-item" data-section="reports">Reports</button>
+        <button class="menu-item" data-section="billing">Billing</button>
+      </nav>
+      <div class="sidebar-footer">
+        <p>Designed for college project work.</p>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div>
+          <h2>Retail Inventory and Sales Management</h2>
+          <p>Manage products, customers, credit invoices, and profit analytics.</p>
+        </div>
+        <div class="topbar-actions">
+          <button id="resetData" class="button button-secondary">Reset Application Data</button>
+          <button id="logoutButton" class="button button-secondary">Logout</button>
+        </div>
+      </header>
+
+      <section id="dashboard" class="section active-section">
+        <div class="section-header">
+          <h3>Dashboard</h3>
+          <p>Summary and quick insights for your retail store.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <span>Total Products</span>
+            <strong id="summaryProducts">0</strong>
+          </article>
+          <article class="card">
+            <span>Total Customers</span>
+            <strong id="summaryCustomers">0</strong>
+          </article>
+          <article class="card">
+            <span>Total Sales</span>
+            <strong id="summarySales">0</strong>
+          </article>
+          <article class="card">
+            <span>Estimated Profit</span>
+            <strong id="summaryProfit">₹0.00</strong>
+          </article>
+        </div>
+        <div class="dashboard-grid">
+          <div class="panel card">
+            <div class="panel-header"><h4>Low Stock Alerts</h4></div>
+            <ul id="lowStockList" class="list"></ul>
+          </div>
+          <div class="panel card">
+            <div class="panel-header"><h4>Top Selling Products</h4></div>
+            <ul id="topProducts" class="list"></ul>
+          </div>
+          <div class="panel card full-width">
+            <div class="panel-header"><h4>Recent Invoices</h4></div>
+            <table class="table compact">
+              <thead>
+                <tr><th>Invoice</th><th>Customer</th><th>Total</th><th>Status</th></tr>
+              </thead>
+              <tbody id="recentInvoices"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <div class="section-header space-between">
+          <div>
+            <h3>Products</h3>
+            <p>Add, update, and manage stock for each product.</p>
+          </div>
+          <button id="openProductForm" class="button">Add Product</button>
+        </div>
+        <div class="panel card">
+          <div class="table-toolbar">
+            <input id="searchProducts" type="search" placeholder="Search products..." />
+          </div>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Stock</th>
+                <th>Sale Price</th>
+                <th>Cost</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="productsTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="customers" class="section">
+        <div class="section-header space-between">
+          <div>
+            <h3>Customers</h3>
+            <p>Manage customer details and credit records.</p>
+          </div>
+          <button id="openCustomerForm" class="button">Add Customer</button>
+        </div>
+        <div class="panel card">
+          <div class="table-toolbar">
+            <input id="searchCustomers" type="search" placeholder="Search customers..." />
+          </div>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Notes</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="customersTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="sales" class="section">
+        <div class="section-header space-between">
+          <div>
+            <h3>Sales Records</h3>
+            <p>View sales history, totals, and profit calculations.</p>
+          </div>
+        </div>
+        <div class="panel card">
+          <div class="table-toolbar">
+            <input id="searchSales" type="search" placeholder="Search invoices..." />
+          </div>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Invoice</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Profit</th>
+                <th>Type</th>
+              </tr>
+            </thead>
+            <tbody id="salesTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="reports" class="section">
+        <div class="section-header">
+          <div>
+            <h3>Reports</h3>
+            <p>Analyze revenue, profit, and product performance.</p>
+          </div>
+        </div>
+        <div class="dashboard-grid">
+          <div class="panel card">
+            <div class="panel-header"><h4>Revenue Summary</h4></div>
+            <div class="report-stat"><span>Total Revenue</span><strong id="reportRevenue">₹0.00</strong></div>
+            <div class="report-stat"><span>Total Profit</span><strong id="reportProfit">₹0.00</strong></div>
+            <div class="report-stat"><span>Total Credit Sales</span><strong id="reportCreditSales">₹0.00</strong></div>
+          </div>
+          <div class="panel card">
+            <div class="panel-header"><h4>Average Sale</h4></div>
+            <div class="report-stat"><span>Average Invoice</span><strong id="reportAverageSale">₹0.00</strong></div>
+            <div class="report-stat"><span>Sales Count</span><strong id="reportSalesCount">0</strong></div>
+          </div>
+          <div class="panel card full-width">
+            <div class="panel-header"><h4>Profit by Product</h4></div>
+            <table class="table compact">
+              <thead><tr><th>Product</th><th>Qty Sold</th><th>Profit</th></tr></thead>
+              <tbody id="productProfitTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="billing" class="section">
+        <div class="section-header">
+          <h3>Billing & Credit Invoices</h3>
+          <p>Create sales invoices, print bills, and track credit payments.</p>
+        </div>
+        <div class="panel card billing-panel">
+          <div class="billing-form-grid">
+            <div>
+              <label for="invoiceCustomer">Customer</label>
+              <select id="invoiceCustomer"></select>
+            </div>
+            <div>
+              <label for="invoiceType">Payment Type</label>
+              <select id="invoiceType">
+                <option value="cash">Cash</option>
+                <option value="credit">Credit</option>
+              </select>
+            </div>
+            <div>
+              <label for="invoiceDiscount">Discount (%)</label>
+              <input id="invoiceDiscount" type="number" min="0" max="100" value="0" />
+            </div>
+          </div>
+          <div class="billing-items-card">
+            <div class="billing-items-header">
+              <h4>Invoice Items</h4>
+              <button id="addInvoiceItem" class="button button-sm">Add Item</button>
+            </div>
+            <table class="table billing-table">
+              <thead>
+                <tr><th>Product</th><th>Qty</th><th>Unit Price</th><th>Line Total</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="invoiceItems"></tbody>
+            </table>
+          </div>
+          <div class="invoice-summary">
+            <div><span>Subtotal</span><strong id="invoiceSubtotal">₹0.00</strong></div>
+            <div><span>Discount</span><strong id="invoiceDiscountAmount">₹0.00</strong></div>
+            <div><span>Total</span><strong id="invoiceTotal">₹0.00</strong></div>
+          </div>
+          <div class="actions-row">
+            <button id="saveInvoice" class="button button-primary">Save Invoice</button>
+            <button id="clearInvoice" class="button button-secondary">Clear Invoice</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="productModal" class="modal">
+    <form method="dialog" class="modal-content">
+      <h3 id="productModalTitle">Add Product</h3>
+      <div class="form-grid">
+        <label>SKU<input id="productSku" type="text" required /></label>
+        <label>Name<input id="productName" type="text" required /></label>
+        <label>Category<input id="productCategory" type="text" /></label>
+        <label>Stock Quantity<input id="productStock" type="number" min="0" value="0" required /></label>
+        <label>Sale Price<input id="productPrice" type="number" min="0" step="0.01" value="0" required /></label>
+        <label>Purchase Cost<input id="productCost" type="number" min="0" step="0.01" value="0" required /></label>
+      </div>
+      <div class="modal-actions">
+        <button type="submit" class="button button-primary">Save</button>
+        <button type="button" id="closeProductModal" class="button button-secondary">Cancel</button>
+      </div>
+      <input type="hidden" id="editingProductId" />
+    </form>
+  </dialog>
+
+  <dialog id="customerModal" class="modal">
+    <form method="dialog" class="modal-content">
+      <h3 id="customerModalTitle">Add Customer</h3>
+      <div class="form-grid">
+        <label>Name<input id="customerName" type="text" required /></label>
+        <label>Phone<input id="customerPhone" type="text" /></label>
+        <label>Email<input id="customerEmail" type="email" /></label>
+        <label>Notes<textarea id="customerNotes" rows="3"></textarea></label>
+      </div>
+      <div class="modal-actions">
+        <button type="submit" class="button button-primary">Save</button>
+        <button type="button" id="closeCustomerModal" class="button button-secondary">Cancel</button>
+      </div>
+      <input type="hidden" id="editingCustomerId" />
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
